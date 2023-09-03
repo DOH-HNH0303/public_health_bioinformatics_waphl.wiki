@@ -5,7 +5,7 @@ This document provides instructions for using the RECAPP. This pipeline is desig
 
 The Recombination-Aware Phylogenetic Analysis Pipeline performs the following steps:
 
-1. **Phylogenetic Inference of all sequences provided**
+1. **Phylogenetic Inference of all sequences provided _(optional)_**
    - Conducts pan-genome sequence alignment using the `ska` tool.
    - Performs recombination detection and filtering using `gubbins`.
    - Masks recombinant regions in the alignment when detected
@@ -18,9 +18,6 @@ The Recombination-Aware Phylogenetic Analysis Pipeline performs the following st
    - Performs analysis on the presence and absence of genes using `pirate`.
    - Plot for each clade with a phylogenetic tree, gene presence/absence, and detected recombination.
 
-3. **Results Summarization**
-   - Zips and collects the various output files from the pipeline.
-   - Captures tool versions used in the pipeline.
 
 ### Pipeline Inputs
 
@@ -56,12 +53,12 @@ The pipeline produces the following outputs of interest:
 - Masked FASTA files _(when recombination has been detected)_
 - Phylogenetic trees
 - Clade-specific results and trees
-- Summarized output files
 - Plot with phylogenetic tree, gene presence/absence, and recombination for each clade
 
-### Notes
+### Limitations and Notes
 
 - If no core SNP matrix is produced, a note indicating this will be generated.
+- Clade analysis is not performed on clades with less than 2 sequences
 - The pipeline captures tool versions used in the analysis.
 
 ---

@@ -4,12 +4,12 @@
 <br>
 Sections:
 
-- [RECAPP Overview](https://github.com/DOH-HNH0303/public_health_bioinformatics_waphl/wiki/RECAPP:-Recombination%E2%80%90Aware-Phylogenetic-Analysis-Pipeline-Documentation#-recapp-overview)
+- [RECAPP Overview](#recapp-overview)
 - [Limitations and Notes](#limitations-and-notes)
-- [Pipeline Input Descriptions](https://github.com/DOH-HNH0303/public_health_bioinformatics_waphl/wiki/RECAPP:-Recombination%E2%80%90Aware-Phylogenetic-Analysis-Pipeline-Documentation/wiki#-pipeline-input-descriptions)
-- [Pipeline Outputs](https://github.com/DOH-HNH0303/public_health_bioinformatics_waphl/wiki/RECAPP:-Recombination%E2%80%90Aware-Phylogenetic-Analysis-Pipeline-Documentation/wiki#-pipeline-outputs)
-- [Getting Started: Setting up and Running RECAPP](https://github.com/DOH-HNH0303/public_health_bioinformatics_waphl/wiki/RECAPP:-Recombination%E2%80%90Aware-Phylogenetic-Analysis-Pipeline-Documentation/wiki#-getting-started:-setting-up-and-running-recapp)
-- [Test Dataset](https://github.com/DOH-HNH0303/public_health_bioinformatics_waphl/wiki/RECAPP:-Recombination%E2%80%90Aware-Phylogenetic-Analysis-Pipeline-Documentation/wiki#-test-dataset)
+- [Pipeline Input Descriptions](#pipeline-input-descriptions)
+- [Pipeline Outputs](#pipeline-outputs)
+- [Getting Started: Setting up and Running RECAPP]#getting-started:-setting-up-and-running-recapp)
+- [Test Dataset](#test-dataset)
 
 ### RECAPP Overview
 

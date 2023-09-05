@@ -124,6 +124,17 @@ Other input of interest:
 <br>
 
 5. Run the pipeline
+6. Check the output file plot_roary:
+
+![image](https://github.com/DOH-HNH0303/public_health_bioinformatics_waphl/assets/88352855/f56963a6-3e5d-43ef-9128-3f4368128153)
+<br>
+
+0. *Gene not present
+1. *Recombination events were not predicted in present gene
+2. *Recombination is unique and is the only one on the gene in dataset
+3. *Multiple recombination events on gene
+4. *Recombination is NOT terminal and is the only recombination event on gene in dataset
+
 
 
 

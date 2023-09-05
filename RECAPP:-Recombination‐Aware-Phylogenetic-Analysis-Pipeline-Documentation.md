@@ -104,11 +104,16 @@ Other input of interest:
 
 
 ### Test Dataset
-1.Download the test dataset sheet and upload to the data tab on Terra.bio. 
+1.Download the test dataset [sheet](https://github.com/DOH-HNH0303/public_health_bioinformatics_waphl/blob/main/tests/data/RECAPP/legionella_pneumo_s1.tsv) and upload to the data tab on Terra.bio. 
+
 2. Download the fastq files for test dataset with the [SRA_FETCH_PHB](https://dockstore.org/workflows/github.com/theiagen/public_health_bioinformatics/SRA_Fetch_PHB:main?tab=info) workflow
+
 3. Run [TheiaProk_Illumina_SE_PHB](https://dockstore.org/workflows/github.com/theiagen/public_health_bioinformatics/TheiaProk_Illumina_SE_PHB:v1.0.0?tab=info) on the downloaded fastq to generate the assembly fasta and gff files used in RECAPP.
+
 4. Go to the set table for your test dataset, select your dataset that refers to all sequences in the test dataset, and open with the RECAPP workflow.
+
 5. Set the version of RECAPP to the most recent version of the pipeline. Set the following attributes in the table below:
+
 | Variable            | Attribute                                        |
 |---------------------|--------------------------------------------------|
 | assembly_gff        | this<your_data_set_table>s.prokka_gff            |

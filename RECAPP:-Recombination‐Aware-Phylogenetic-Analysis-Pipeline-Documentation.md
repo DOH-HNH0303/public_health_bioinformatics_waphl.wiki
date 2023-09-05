@@ -8,7 +8,7 @@ Sections:
 - [Limitations and Notes](#limitations-and-notes)
 - [Pipeline Input Descriptions](#pipeline-input-descriptions)
 - [Pipeline Outputs](#pipeline-outputs)
-- [Getting Started: Setting up and Running RECAPP]#getting-started:-setting-up-and-running-recapp)
+- [Getting Started: Setting up and Running RECAPP](#getting-started-setting-up-and-running-recapp)
 - [Test Dataset](#test-dataset)
 
 ### RECAPP Overview

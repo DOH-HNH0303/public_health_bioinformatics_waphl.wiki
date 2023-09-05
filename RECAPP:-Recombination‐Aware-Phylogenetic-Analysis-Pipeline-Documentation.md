@@ -9,7 +9,7 @@ Sections:
 - [Pipeline Input Descriptions](https://github.com/DOH-HNH0303/public_health_bioinformatics_waphl/wiki#-pipeline-input-descriptions)
 - [Pipeline Outputs](https://github.com/DOH-HNH0303/public_health_bioinformatics_waphl/wiki#-pipeline-outputs)
 - [Getting Started: Setting up and Running RECAPP](https://github.com/DOH-HNH0303/public_health_bioinformatics_waphl/wiki#-getting-started:-setting-up-and-running-recapp)
-- [Test dataset](https://github.com/DOH-HNH0303/public_health_bioinformatics_waphl/wiki#-test-dataset)
+- [Test Dataset](https://github.com/DOH-HNH0303/public_health_bioinformatics_waphl/wiki#-test-dataset)
 
 ### RECAPP Overview
 
